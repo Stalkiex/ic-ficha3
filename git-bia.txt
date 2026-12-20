@@ -1,0 +1,4 @@
+Guia de comandos Git - Bia
+git log --oneline - Mostra o histórico de commits resumido numa linha.
+git diff - Mostra as alterações ainda não preparadas.
+git branch - Lista os ramos existentes e mostra o ramo ativo.
