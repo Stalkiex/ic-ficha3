@@ -1,0 +1,5 @@
+Comandos da Ficha 2 - Maquinas Virtuais
+
+sudo apt update - Atualiza a lista de pacotes disponiveis nos repositorios.
+sudo apt upgrade - Instala as atualizacoes dos pacotes do sistema.
+hostname - Mostra o nome do computador na rede.
