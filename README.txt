@@ -1,4 +1,4 @@
-Guia de Comandos - Introducao aos Computadores
+Guia de Comandos - IC LEDIA
 
 Elementos do grupo:
 - Diogo Aníbal Fernandes Igreja
