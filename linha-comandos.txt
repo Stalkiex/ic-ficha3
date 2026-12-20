@@ -1,0 +1,5 @@
+Comandos da Ficha 1 - Linha de Comandos
+
+pwd - Mostra o caminho completo da diretoria atual.
+ls -la - Lista todos os ficheiros e pastas, incluindo os ocultos.
+find -name "*.txt" - Faz uma coisa muito interessante.
