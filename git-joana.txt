@@ -1,0 +1,4 @@
+Guia de comandos Git - Joana
+git status - Mostra o estado dos ficheiros.
+git add - Envia alterações para a área de preparação.
+git commit - Guarda um commit no histórico.
